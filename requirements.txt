@@ -36,7 +36,7 @@ pytest>=7.0.0
 
 # Examples dependencies
 absl-py>=0.15.0
-tqdm>=4.62.0
+tqdm>=4.67.3
 
 # Optional: For CIFAR10 examples (data loading)
 # torchvision is only needed if using torch DataLoader for compatibility
