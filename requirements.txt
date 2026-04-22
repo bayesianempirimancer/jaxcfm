@@ -14,7 +14,7 @@ jaxlib>=0.4.0
 flax>=0.7.0
 
 # Optimizers (for training)
-optax>=0.1.0
+optax>=0.2.4
 
 # ODE solving (for flow integration)
 # Note: diffrax is recommended but jax.experimental.ode can be used as alternative
