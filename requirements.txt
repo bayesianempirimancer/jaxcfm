@@ -21,7 +21,7 @@ optax>=0.1.0
 diffrax>=0.4.0
 
 # Scientific computing
-numpy>=1.21.0
+numpy>=2.0.2
 scipy>=1.7.0
 scikit-learn>=1.0.0
 
